@@ -1,0 +1,60 @@
+# Introduction to DIY guide.
+
+Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
+
+
+## Parts Needed
+
+I purchased all of the components off of Amazon. Here are some Amazon links. (DISCLAIMER: I take no responsibility for the components you choose to buy, you do so at your own risk!).
+
+* D1 mini (ESP8266) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!)
+* RGB LED - Common Anode - I am using a single LED off of some 5v LED tape. This has great solder points and already has the resistors built in.
+* Small amount of wire. I'm using some 5 conductor flat wire for LED tape.
+* USB to Micro USB cable and a 5V power source (one per unit).
+* #3 3/4" screws x 4
+* And of course solder and a soldering iron.
+
+
+## Soldering the circuit
+The circuit itself is quite simple, but the size of it can make the soldering process a bit tricky. Having something to hold the components in place while soldering is a great help.
+
+The LED strip has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
+* Blue - 32mm
+* Red - 30mm
+* Green - 30mm
+* Black 21mm
+
+Connect the wires as follows. Blue-D0, Red-D1, Green-D2, Black-5V
+Once connected CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture. 
+
+## Printing Case
+Print in any material you like. I used PETG with a 0.4mm nozzle at 0.25mm layer height.
+The dome for the LED was printed in clear PETG 0.25mm layer height 2 parameters and 5% infill with 2 top and bottom layers.
+The trick with the dome is to uses as little material as possible too allow as much light through as possible.
+No supports are needed for any pieces if they are oriented correctly.
+
+## Assembling The Case
+ 
+
+# Assembling Battery Case
+This version is much more complicated an requires a bit of modification to the individual parts.
+
+## Additional Parts Needed
+* Everything listed in the above parts list.
+* D1 Battery Shield
+* 500ma 3.7v Lithium Ion pack
+* Micro latching switch
+* Small heat shrink tubing
+
+## Assembling the Components.
+* The first step is to remove the battery connector from the battery shield. Apply a little heat from the soldering iron and use pliers to pull the connector off. Be careful because we will be soldering the battery wires directly to the pads where the connector was.
+* Cut the power connector off of the battery. DO NOT CUT BOTH WIRES AT THE SAME TIME!!! If you do you will short the battery at that can cause a FIRE!!! USE EXTREME CAUTION!!
+* Solder the battery wires to the pads on the battery shield. The pads are labeled. Red + Black - Move the wires to the left so they can bend over the notch on the left side of the board. Use some hot glue to glue the wires down to the board. This will prevent them from breaking.
+* Solder the header pins to the battery shield as show in the picture. Note that one pin is removed from the right side. The only pin that must be soldered is the GND pin. Other than that solder as many pins as you'd like to secure them to the board.
+* Use a continuity tester to find which two pins on the micro switch latch closed when the button is pressed. The ones I have are DPDT so there will be 2 sets that work. Cut off all 4 other pins.
+* Solder 2 24mm long wires to each pin of the switch and seal with heat shrink tubing.
+* Solder one wire from the switch to the remaining 5V hole of the battery shield.
+* Solder the Remaining switch wire to the 5V hole on the D1 Mini from the underside. Silver rectangle WIFI module is the top. Before continuing, make sure the switch is in the off position. We don't want to be soldering on live components.
+* Slide the D1 board onto the header pins on the battery shield. Make sure to push it all the way down until the two USB connectors are touching. Then solder the matching pins that you soldered on the battery shield. Be sure to also solder pins D0, D1, D2, D3 and GND. This will make soldering the led easier.
+*Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
+Blue - 32mm, Red - 30mm, Green - 30mm,Black 21mm
