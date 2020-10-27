@@ -3,7 +3,7 @@ Wireless tally light for use with ATEM switchers. Connects over WiFi using only 
 
 Should easily be convertable to use with regular Arduino boards and an ESP8266 module, by changeing the include statements and a few other things (however, this is not tested).
 
-__DIY guide__ is available in the [wiki](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266.wiki.git).
+__DIY guide__ is available in the [wiki](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/DIY-Guide).
 
 # What does it do?
 Once set up, it will automatically connect to an ATEM swithcer over WiFi and function as a tally light.
