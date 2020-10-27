@@ -1,4 +1,3 @@
-# Programming Guide
 Here are the details for programing the D1 Mini.
 
 ## Driver
