@@ -28,6 +28,7 @@ The LED strip has four pads - Blue, RED, GREEN, and Positive +. The length of ea
 
 Connect the wires as follows. Blue-D0, Red-D1, Green-D2, Black-5V
 Once connected CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture. 
+When finished, I suggest you go [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Programming-Guide) and program the board and check for correct operation before continuing on and install it into the case.
 
 ## Printing Case
 Print in any material you like. I used PETG with a 0.4mm nozzle at 0.25mm layer height.
@@ -65,7 +66,7 @@ This version is much more complicated an requires a bit of modification to the i
 * Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
 Blue - 32mm, Red - 30mm, Green - 30mm,Black 21mm
 * Once soldered CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture.
-* Once you have finished soldering everything I suggest you go [here](test) and program the board and check for correct operation before continuing on and install it into the case.
+* Once you have finished soldering everything I suggest you go [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Programming-Guide) and program the board and check for correct operation before continuing on and install it into the case.
 
 ## Assembling The Case
 Once you have printed all of the pieces assembly is quite simple.
