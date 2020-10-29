@@ -8,8 +8,8 @@ Even though this is a DIY electronics project, no coding is required at all, and
 I purchased all of the components off of Amazon. Here are some Amazon links. (DISCLAIMER: I take no responsibility for the components you choose to buy, you do so at your own risk!).
 
 * D1 mini (ESP8266) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!) [Amazon](https://www.amazon.com/dp/B076F52NQD/ref=cm_sw_r_cp_api_i_j8BMFbVMD981K?_encoding=UTF8&psc=1)
-* RGB LED - Common Anode - I am using a single LED off of some 5v LED tape. This has great solder points and already has the resistors built in.
-* Small amount of wire. I'm using some 5 conductor flat wire for LED tape.
+* RGB LED - Common Anode - I am using a single LED off of some 5v LED tape. This has great solder points and already has the resistors built in. [Amazon](https://www.amazon.com/dp/B08CXQ2Q6Y/ref=cm_sw_r_cp_api_i_ZuHMFb9DC0RYG?_encoding=UTF8&psc=1)
+* Small amount of wire. I'm using some 5 conductor flat wire for LED tape. [Amazon](https://www.amazon.com/dp/B089N4SWC1/ref=cm_sw_r_cp_api_i_9yHMFbMJH4DRB)
 * USB to Micro USB cable and a 5V power source (one per unit).
 * #3 3/4" screws x 4
 * And of course solder and a soldering iron.
@@ -42,8 +42,8 @@ This version is much more complicated an requires a bit of modification to the i
 ## Additional Parts Needed
 * Everything listed in the above parts list.
 * D1 Battery Shield [Amazon](https://www.amazon.com/dp/B0855RYB5J/ref=cm_sw_r_cp_api_i_V7BMFbVTESWP2?_encoding=UTF8&psc=1)
-* 500mah 3.7v Lithium Ion pack [Amazon](https://www.amazon.com/dp/B07TS8M2FK/ref=cm_sw_r_cp_api_i_05BMFbX8CPVRC?_encoding=UTF8&psc=1)
-* Micro latching switch
+* 500mAh 3.7v Lithium Ion pack (Must Be 33mm x 25mm x6mm to fit in the case) [Amazon](https://www.amazon.com/dp/B07TS8M2FK/ref=cm_sw_r_cp_api_i_05BMFbX8CPVRC?_encoding=UTF8&psc=1)
+* Micro latching switch 7mm X 7mm [Amazon](https://www.amazon.com/dp/B07F72G225/ref=cm_sw_r_cp_api_i_2vHMFb5C7TZ7A?_encoding=UTF8&psc=1)
 * Small heat shrink tubing
 
 ## Assembling the Components.
