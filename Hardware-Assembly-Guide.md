@@ -47,7 +47,7 @@ Once you have printed all the the case parts assembly is quite simple.
 This version is much more complicated an requires a bit of modification to the individual parts.
 
 ## Parts Needed
-* Everything listed in the above [parts list](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide/_edit#parts-needed).
+* Everything listed in the above [parts list](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide#parts-needed).
 * D1 Battery Shield [Amazon](https://www.amazon.com/dp/B0855RYB5J/ref=cm_sw_r_cp_api_i_V7BMFbVTESWP2?_encoding=UTF8&psc=1)
 * 500mAh 3.7v Lithium Ion pack (Must Be 33mm x 25mm x6mm to fit in the case) [Amazon](https://www.amazon.com/dp/B07TS8M2FK/ref=cm_sw_r_cp_api_i_05BMFbX8CPVRC?_encoding=UTF8&psc=1)
 * Micro latching switch 7mm X 7mm [Amazon](https://www.amazon.com/dp/B07F72G225/ref=cm_sw_r_cp_api_i_2vHMFb5C7TZ7A?_encoding=UTF8&psc=1)
