@@ -1,11 +1,13 @@
 # Introduction to DIY guide.
 
-Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.
-
+Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.   
+Continue reading for the USB powered version.   
+Click [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide/_edit#assembling-battery-case) to jump to the battery powered version.
 
 ## Parts Needed
 
-I purchased all of the components off of Amazon. Here are some Amazon links. (DISCLAIMER: I take no responsibility for the components you choose to buy, you do so at your own risk!).
+I purchased all of the components off of Amazon. Here are some Amazon links.   
+(DISCLAIMER: I take no responsibility for the components you choose to buy, you do so at your own risk!).
 
 * D1 mini (ESP8266) - Make sure to get one with 4M Bytes of flash (not D1 mini lite with only 1M Byte flash!) [Amazon](https://www.amazon.com/dp/B076F52NQD/ref=cm_sw_r_cp_api_i_j8BMFbVMD981K?_encoding=UTF8&psc=1)
 * RGB LED - Common Anode - I am using a single LED off of some 5v LED tape. This has great solder points and already has the resistors built in. [Amazon](https://www.amazon.com/dp/B08CXQ2Q6Y/ref=cm_sw_r_cp_api_i_ZuHMFb9DC0RYG?_encoding=UTF8&psc=1)
@@ -34,13 +36,17 @@ The trick with the dome is to uses as little material as possible too allow as m
 No supports are needed for any pieces if they are oriented correctly.
 
 ## Assembling The Case
- 
+Once you have printed all the the case parts assembly is quite simple.
+* Insert the D1 board into the case bottom. You may need to sand the edges of the board a little to get it to slide in easier.
+* Press the Dome into the opening in the top. It should just snap into place. If needed you can use a little super glue.
+* Place the top onto to bottom. Be sure to align the dome over the LED. (The dome is not centered on the top.)
+* Use 4 screws to attach the top. 
 
-# Assembling Battery Case
+# Assembling Battery Version
 This version is much more complicated an requires a bit of modification to the individual parts.
 
-## Additional Parts Needed
-* Everything listed in the above parts list.
+## Parts Needed
+* Everything listed in the above [parts list](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide/_edit#parts-needed).
 * D1 Battery Shield [Amazon](https://www.amazon.com/dp/B0855RYB5J/ref=cm_sw_r_cp_api_i_V7BMFbVTESWP2?_encoding=UTF8&psc=1)
 * 500mAh 3.7v Lithium Ion pack (Must Be 33mm x 25mm x6mm to fit in the case) [Amazon](https://www.amazon.com/dp/B07TS8M2FK/ref=cm_sw_r_cp_api_i_05BMFbX8CPVRC?_encoding=UTF8&psc=1)
 * Micro latching switch 7mm X 7mm [Amazon](https://www.amazon.com/dp/B07F72G225/ref=cm_sw_r_cp_api_i_2vHMFb5C7TZ7A?_encoding=UTF8&psc=1)
@@ -56,5 +62,24 @@ This version is much more complicated an requires a bit of modification to the i
 * Solder one wire from the switch to the remaining 5V hole of the battery shield.
 * Solder the Remaining switch wire to the 5V hole on the D1 Mini from the underside. Silver rectangle WIFI module is the top. Before continuing, make sure the switch is in the off position. We don't want to be soldering on live components.
 * Slide the D1 board onto the header pins on the battery shield. Make sure to push it all the way down until the two USB connectors are touching. Then solder the matching pins that you soldered on the battery shield. Be sure to also solder pins D0, D1, D2, D3 and GND. This will make soldering the led easier.
-*Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
+* Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
 Blue - 32mm, Red - 30mm, Green - 30mm,Black 21mm
+* Once soldered CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture.
+* Once you have finished soldering everything I suggest you go [here](test) and program the board and check for correct operation before continuing on and install it into the case.
+
+## Assembling The Case
+Once you have printed all of the pieces assembly is quite simple.
+* Place the battery into the bottom of the case with the wires going into the cutout on the left side of the case.
+* Slide the button through the hole on the right side of the case. Be sure to have the wires on the left side.
+* Place the boards into the case on top of the battery. Make sure that the boards are pushed all the way to the back of the case where the large opening is. You may need to sand the edges of the board slightly to make it easier to insert.   
+Be sure to pay attention to the battery and switch wires to avoid pinching or breaking them.
+* Press the Dome into the top from the side with the raised tabs. It's a snap fit but if needed you can use super glue.
+* Slide the top onto the case bottom. The long skinny tab goes between the boards and the case opposite the usb connectors. Make sure the LED signs up with the dome.
+* Insert 4 screws.
+
+## Opperation
+Once everything is assembled you're ready to go. Here are some tips with how the battery case operates.
+* The top USB port can be used to program the board and provide power if you do not wish to use the battery.   
+It is recommended that you have the switch in the off position when plugging into a computer.
+* The bottom USB port is for charging the battery. There are some LEDs inside that will light up to show status. Red= Charging. Blue= Charged.   
+You can use the Tally Light while it is being charged off of USB.
