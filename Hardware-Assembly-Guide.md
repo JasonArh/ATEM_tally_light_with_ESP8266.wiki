@@ -2,7 +2,7 @@
 
 Even though this is a DIY electronics project, no coding is required at all, and only a limited amount of soldering is needed. The D1 mini board (with the ESP8266 WiFi module) handles powering the chip via USB, and enables uploading the firmware over the same USB connection from PC or Mac.   
 Continue reading for the USB powered version.   
-Click [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide/_edit#assembling-battery-case) to jump to the battery powered version.
+Click [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Hardware-Assembly-Guide#assembling-battery-version) to jump to the battery powered version.
 
 ## Parts Needed
 
