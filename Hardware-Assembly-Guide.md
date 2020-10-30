@@ -20,14 +20,23 @@ I purchased all of the components off of Amazon. Here are some Amazon links.
 ## Soldering the circuit
 The circuit itself is quite simple, but the size of it can make the soldering process a bit tricky. Having something to hold the components in place while soldering is a great help.
 
-The LED strip has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
-* Blue - 32mm
-* Red - 30mm
-* Green - 30mm
-* Black 21mm
+The LED strip has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.  
+Color  |  Length
+-------|---------
+Blue | 32mm
+Red | 30mm
+Green | 30mm
+Black | 21mm
 
-Connect the wires as follows. Blue-D0, Red-D1, Green-D2, Black-5V
-Once connected CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture. 
+Connect the wires as follows.  
+Color  |  Pin
+-------|-------
+Blue  | D0   
+Red  | D1  
+Green  |  D2   
+Black  |  5V  
+
+Once connected CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture.  
 When finished, I suggest you go [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Programming-Guide) and program the board and check for correct operation before continuing on and install it into the case.
 
 ## Printing Case
