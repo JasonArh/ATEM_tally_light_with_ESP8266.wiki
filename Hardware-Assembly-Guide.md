@@ -72,8 +72,24 @@ This version is much more complicated an requires a bit of modification to the i
 * Solder one wire from the switch to the remaining 5V hole of the battery shield.
 * Solder the Remaining switch wire to the 5V hole on the D1 Mini from the underside. Silver rectangle WIFI module is the top. Before continuing, make sure the switch is in the off position. We don't want to be soldering on live components.
 * Slide the D1 board onto the header pins on the battery shield. Make sure to push it all the way down until the two USB connectors are touching. Then solder the matching pins that you soldered on the battery shield. Be sure to also solder pins D0, D1, D2, D3 and GND. This will make soldering the led easier.
-* Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +. The length of each wire is very important to not crowd the case or break the contacts.
-Blue - 32mm, Red - 30mm, Green - 30mm,Black 21mm
+* Solder the wires to the LED strip, it has four pads - Blue, RED, GREEN, and Positive +.  
+The length of each wire is very important to not crowd the case or break the contacts.   
+
+  Color  |  Length   
+  -------|---------  
+  Blue | 32mm  
+  Red | 30mm  
+  Green | 30mm  
+  Black | 21mm  
+
+* Connect the wires as follows.    
+
+  Color  |  Pin   
+  -------|-------  
+  Blue  | D0     
+  Red  | D1   
+  Green  |  D2     
+  Black  |  5V   
 * Once soldered CAREFULLY bend the wires underneath the LED and route them around the silver box as shown in the picture.
 * Once you have finished soldering everything I suggest you go [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/wiki/Programming-Guide) and program the board and check for correct operation before continuing on and install it into the case.
 
