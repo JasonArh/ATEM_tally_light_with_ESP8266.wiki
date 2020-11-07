@@ -13,7 +13,7 @@ I purchased all of the components off of Amazon. Here are some Amazon links.
 * RGB LED - Common Anode - I am using a single LED off of some 5v LED tape. This has great solder points and already has the resistors built in. [Amazon](https://www.amazon.com/dp/B08CXQ2Q6Y/ref=cm_sw_r_cp_api_i_ZuHMFb9DC0RYG?_encoding=UTF8&psc=1)
 * Small amount of wire. I'm using some 5 conductor flat wire for LED tape. [Amazon](https://www.amazon.com/dp/B089N4SWC1/ref=cm_sw_r_cp_api_i_9yHMFbMJH4DRB)
 * USB to Micro USB cable and a 5V power source (one per unit).
-* #3 3/4" screws x 4
+* #3 3/8" screws x 4
 * And of course solder and a soldering iron.
 
 
@@ -24,7 +24,7 @@ The LED strip has four pads - Blue, RED, GREEN, and Positive +. The length of ea
 Color  |  Length
 -------|---------
 Blue | 32mm
-Red | 30mm
+Red | 32mm
 Green | 30mm
 Black | 21mm
 
