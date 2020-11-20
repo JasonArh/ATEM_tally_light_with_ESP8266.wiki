@@ -29,7 +29,7 @@ In in order for the Arduino IDE to be able to program the D1 mini it needs a boa
 
 Now we need to download the the files containing the program for the tally light.
 
-1. Download the latest release **here**. Select **Source code (zip)** and extract the zip files once the download has completed.
+1. Download the latest release [here](https://github.com/JasonArh/ATEM_tally_light_with_ESP8266/releases). Select **Source code (zip)** and extract the zip files once the download has completed.
 2. Open the **Arduino** sketch folder. By default created in **Documents/Arduino** on your computer by the Arduino IDE.
 3. Copy and paste the **libraries** and **ATEM_tally_light** folder from the download into the **Arduino** folder (A libraries folder might be there, in that case the content should merge. If not, copy the content of the libraries folder into the Documents/Arduino/libraries folder)
 
@@ -37,7 +37,7 @@ Now we need to download the the files containing the program for the tally light
 
 By now you should be all set to program the D1 mini by following these steps.
 
-1. Open the **ATEM_tally_light.ino** file with the Arduino IDE (placed in Documents/Arduino/ATEM_tally_light/ATEM_tally_light.ino)
+1. Open the **ATEM_tally_light_2_1_LED_Strip.ino** file with the Arduino IDE (placed in Documents/Arduino/ATEM_tally_light_2_1_LED_Strip/ATEM_tally_light_2_1_LED_Strip.ino)
 2. Check which COM ports ports are currently available in the Arduino IDE in Tools -> port -> list of COM ports (if none, don't worry)
 3. Connect the D1 mini to your computer with a usb cable, and **select** the new COM port that came up. You should now be connected to your board.
 4. Hit the **upload** button (2nd button, with an arrow pointing right) and wait for the upload to finish. This can take a few minutes and red text will be shown in the console at the bottom of the window. It might show a few warnings but this is normal. The important part is that a small LED on the D1 mini board should start blinking after a while, and the tally LED will flicker in red, while the console prints out how far it is with uploading the program. It will tell you when it's done in the blue bar above the console. If it fails the bar will turn orange and give an error message.
